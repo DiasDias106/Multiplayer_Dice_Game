@@ -1,17 +1,17 @@
 {
   "images" : [
     {
-      "filename" : "dado6.png",
+      "filename" : "die1.png",
       "idiom" : "universal",
       "scale" : "1x"
     },
     {
-      "filename" : "dado6@2x.png",
+      "filename" : "die1@2x.png",
       "idiom" : "universal",
       "scale" : "2x"
     },
     {
-      "filename" : "dado6@3x.png",
+      "filename" : "die1@3x.png",
       "idiom" : "universal",
       "scale" : "3x"
     }

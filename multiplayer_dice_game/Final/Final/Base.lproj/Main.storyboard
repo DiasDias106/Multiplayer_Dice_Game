@@ -16,13 +16,13 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="842"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Quantidade de jogadores(MAX: 4)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="dcf-fc-6P5">
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Number of players (MAX: 4)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="dcf-fc-6P5">
                                 <rect key="frame" x="53" y="200" width="262" height="34"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="14"/>
                                 <textInputTraits key="textInputTraits"/>
                             </textField>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Quantidade de dados:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xZI-lJ-hT9">
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Number of dice:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xZI-lJ-hT9">
                                 <rect key="frame" x="65" y="311" width="169" height="21"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
@@ -36,7 +36,7 @@
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Quantidade de rondas:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4cI-C8-XuZ">
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Number of rounds:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4cI-C8-XuZ">
                                 <rect key="frame" x="60" y="348" width="174" height="21"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
@@ -50,11 +50,11 @@
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="dado1" translatesAutoresizingMaskIntoConstraints="NO" id="PMN-EB-fFI">
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="die1" translatesAutoresizingMaskIntoConstraints="NO" id="PMN-EB-fFI">
                                 <rect key="frame" x="37" y="410" width="126" height="126"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                             </imageView>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="dado2" translatesAutoresizingMaskIntoConstraints="NO" id="5q0-wj-chV">
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="die2" translatesAutoresizingMaskIntoConstraints="NO" id="5q0-wj-chV">
                                 <rect key="frame" x="220" y="410" width="126" height="126"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                             </imageView>
@@ -62,31 +62,31 @@
                                 <rect key="frame" x="69" y="550" width="63" height="35"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="plain" title="Rolar"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Roll"/>
                                 <connections>
-                                    <action selector="bdados1:" destination="BYZ-38-t0r" eventType="touchUpInside" id="hwA-Dc-DDo"/>
+                                    <action selector="rollDice:" destination="BYZ-38-t0r" eventType="touchUpInside" id="hwA-Dc-DDo"/>
                                 </connections>
                             </button>
                             <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z1W-wS-g4z">
                                 <rect key="frame" x="252" y="550" width="63" height="35"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="plain" title="Rolar"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Roll"/>
                                 <connections>
-                                    <action selector="bdado2:" destination="BYZ-38-t0r" eventType="touchUpInside" id="YK2-R7-3KK"/>
+                                    <action selector="rollRounds:" destination="BYZ-38-t0r" eventType="touchUpInside" id="YK2-R7-3KK"/>
                                 </connections>
                             </button>
                             <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="oq8-AC-hpX">
                                 <rect key="frame" x="150" y="693" width="94" height="35"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="plain" title="Começar"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Start"/>
                                 <connections>
-                                    <action selector="bcomeca:" destination="BYZ-38-t0r" eventType="touchUpInside" id="A2x-4C-YN7"/>
+                                    <action selector="startGame:" destination="BYZ-38-t0r" eventType="touchUpInside" id="A2x-4C-YN7"/>
                                     <segue destination="7AA-dH-24H" kind="show" id="RjY-nD-t5E"/>
                                 </connections>
                             </button>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Jogo dos Dados" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aCC-ke-C9j">
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Dice Game" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aCC-ke-C9j">
                                 <rect key="frame" x="135" y="103" width="124" height="21"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
@@ -99,14 +99,14 @@
                     </view>
                     <navigationItem key="navigationItem" id="eY2-Mp-Q63"/>
                     <connections>
-                        <outlet property="btncomeca" destination="oq8-AC-hpX" id="uuM-WK-u1B"/>
-                        <outlet property="btndados" destination="MUn-ty-kC9" id="MUf-aw-NxS"/>
-                        <outlet property="btnrondas" destination="Z1W-wS-g4z" id="XFe-UO-L1R"/>
-                        <outlet property="imgdado1" destination="PMN-EB-fFI" id="j88-Tb-edG"/>
-                        <outlet property="imgdado2" destination="5q0-wj-chV" id="mLP-QB-8oG"/>
-                        <outlet property="lbdados" destination="08W-oz-YUe" id="eZe-gx-iaa"/>
-                        <outlet property="lbrondas" destination="s4e-t6-pQI" id="yTQ-T0-wCJ"/>
-                        <outlet property="txtjogadores" destination="dcf-fc-6P5" id="CdQ-p5-xIR"/>
+                        <outlet property="btnStart" destination="oq8-AC-hpX" id="uuM-WK-u1B"/>
+                        <outlet property="btnDice" destination="MUn-ty-kC9" id="MUf-aw-NxS"/>
+                        <outlet property="btnRounds" destination="Z1W-wS-g4z" id="XFe-UO-L1R"/>
+                        <outlet property="imgDie1" destination="PMN-EB-fFI" id="j88-Tb-edG"/>
+                        <outlet property="imgDie2" destination="5q0-wj-chV" id="mLP-QB-8oG"/>
+                        <outlet property="lbDice" destination="08W-oz-YUe" id="eZe-gx-iaa"/>
+                        <outlet property="lbRounds" destination="s4e-t6-pQI" id="yTQ-T0-wCJ"/>
+                        <outlet property="txtPlayers" destination="dcf-fc-6P5" id="CdQ-p5-xIR"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
@@ -121,14 +121,14 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Jogador" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="esJ-8x-ZMl">
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Player" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="esJ-8x-ZMl">
                                 <rect key="frame" x="89" y="117" width="63" height="21"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Pontos" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dY0-9l-17g">
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Points" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dY0-9l-17g">
                                 <rect key="frame" x="235" y="117" width="53" height="21"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
@@ -146,7 +146,7 @@
                                 <rect key="frame" x="165" y="703" width="64" height="35"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="plain" title="Inicio"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Home"/>
                                 <connections>
                                     <segue destination="BYZ-38-t0r" kind="show" id="9yZ-l1-5gr"/>
                                 </connections>
@@ -163,8 +163,8 @@
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                     </view>
                     <connections>
-                        <outlet property="lbjogadores" destination="ygB-HG-tQx" id="8MZ-JN-pOY"/>
-                        <outlet property="lbpontos" destination="VAS-v7-D8c" id="utb-4J-1ng"/>
+                        <outlet property="lbPlayers" destination="ygB-HG-tQx" id="8MZ-JN-pOY"/>
+                        <outlet property="lbScores" destination="VAS-v7-D8c" id="utb-4J-1ng"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="lHn-KV-Udy" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
@@ -179,7 +179,7 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="842"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Ronda:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GH4-z2-Zcl">
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Round:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GH4-z2-Zcl">
                                 <rect key="frame" x="155" y="153" width="54" height="21"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
@@ -200,7 +200,7 @@
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Jogador:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MyA-kj-esK">
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Player:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MyA-kj-esK">
                                 <rect key="frame" x="141" y="182" width="68" height="21"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
@@ -211,12 +211,12 @@
                                 <rect key="frame" x="165" y="655" width="63" height="35"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="gray" title="Rolar"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Roll"/>
                                 <connections>
-                                    <action selector="bjogar:" destination="7AA-dH-24H" eventType="touchUpInside" id="JB3-jH-5Ay"/>
+                                    <action selector="rollDie:" destination="7AA-dH-24H" eventType="touchUpInside" id="JB3-jH-5Ay"/>
                                 </connections>
                             </button>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="dado2" translatesAutoresizingMaskIntoConstraints="NO" id="bXw-Rf-pwn">
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="die2" translatesAutoresizingMaskIntoConstraints="NO" id="bXw-Rf-pwn">
                                 <rect key="frame" x="133" y="363" width="126" height="126"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                             </imageView>
@@ -227,7 +227,7 @@
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Pontuaçao:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bs5-uZ-Nh1">
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Score:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bs5-uZ-Nh1">
                                 <rect key="frame" x="123" y="211" width="86" height="21"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
@@ -240,11 +240,11 @@
                     </view>
                     <navigationItem key="navigationItem" id="15z-JH-7sb"/>
                     <connections>
-                        <outlet property="btnrolar" destination="y8W-k4-YMO" id="wla-ny-3OG"/>
-                        <outlet property="imgdado" destination="bXw-Rf-pwn" id="PaK-b2-lA2"/>
-                        <outlet property="lbjogador" destination="LgR-iB-lYq" id="uVq-mg-ixb"/>
-                        <outlet property="lbpontuacao" destination="zI5-mc-B34" id="wd1-Pv-Mck"/>
-                        <outlet property="lbrondas" destination="zGJ-Ms-W61" id="MW9-AB-4By"/>
+                        <outlet property="btnRoll" destination="y8W-k4-YMO" id="wla-ny-3OG"/>
+                        <outlet property="imgDie" destination="bXw-Rf-pwn" id="PaK-b2-lA2"/>
+                        <outlet property="lbPlayer" destination="LgR-iB-lYq" id="uVq-mg-ixb"/>
+                        <outlet property="lbScore" destination="zI5-mc-B34" id="wd1-Pv-Mck"/>
+                        <outlet property="lbRounds" destination="zGJ-Ms-W61" id="MW9-AB-4By"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="ZRX-MC-NJG" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
@@ -274,8 +274,8 @@
         <segue reference="9yZ-l1-5gr"/>
     </inferredMetricsTieBreakers>
     <resources>
-        <image name="dado1" width="100" height="100"/>
-        <image name="dado2" width="100" height="100"/>
+        <image name="die1" width="100" height="100"/>
+        <image name="die2" width="100" height="100"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>

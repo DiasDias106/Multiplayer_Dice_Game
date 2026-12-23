@@ -19,7 +19,7 @@
 ## 🎮 How to Play
 
 1. **Setup screen**: enter the **number of players** and roll the dice to decide the game settings (number of dice and **number of rounds**).
-2. **Game screen**: the current round and player are displayed. Each player taps **Play** to roll, and the result is added to their score.
+2. **Game screen**: the current round and player are displayed. Each player taps **Roll** to roll, and the result is added to their score.
 3. Turns rotate through every player, round after round.
 4. **Results screen**: after the last round, all players and their total points are listed. The highest score wins! 🏆
 
@@ -41,19 +41,19 @@
 This repository contains the app's **source files, storyboards and assets** (the `.xcodeproj` file is not included). To run it:
 
 1. Create a new **iOS App** project in Xcode (Interface: *Storyboard*, Language: *Swift*).
-2. Replace the generated files with the contents of `jogo_dados_multiplayer/Final/Final/` (Swift files, `Base.lproj/`, `Assets.xcassets/`, `Info.plist`).
+2. Replace the generated files with the contents of `multiplayer_dice_game/Final/Final/` (Swift files, `Base.lproj/`, `Assets.xcassets/`, `Info.plist`).
 3. Build and run on the iOS Simulator or a device.
 
 ## 📁 Project Structure
 
 ```
-jogo_dados_multiplayer/Final/Final/
+multiplayer_dice_game/Final/Final/
 ├── ViewController.swift    # Setup screen: players, dice and rounds
 ├── ViewController2.swift   # Game screen: turns, rolls and scoring
 ├── ViewController3.swift   # Results screen
 ├── AppDelegate.swift / SceneDelegate.swift
 ├── Base.lproj/             # Main.storyboard and LaunchScreen.storyboard
-└── Assets.xcassets/        # Dice images (dado1–dado6), app icon and colours
+└── Assets.xcassets/        # Dice images (die1–die6), app icon and colours
 ```
 
 ## 📜 License
